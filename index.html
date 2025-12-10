@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shape Shooter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="game-area" id="gameArea">
+    
+    <div class="stats">
+      <div class="stat-box">
+        <div class="stat-value" id="score">0</div>
+        <div class="stat-label">Score</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-value" id="highScore">0</div>
+        <div class="stat-label">High Score</div>
+      </div>
+    </div>
+
+    <div class="health-bar">
+      <div class="health-fill" id="healthFill"></div>
+    </div>
+
+    <div class="start-screen" id="startScreen">
+      <div class="title">SHAPE SHOOTER</div>
+      <div class="subtitle">Move mouse • Click to shoot</div>
+      <button class="start-button" onclick="startGame()">Start Game</button>
+    </div>
+
+    <div class="game-over-screen hidden" id="gameOverScreen">
+      <div class="game-over-content">
+        <div class="game-over-title">YOU DIED!</div>
+        <div class="game-over-message" id="gameOverMessage">
+          Wow, you really let those shapes get the better of you, huh?
+        </div>
+        <div class="game-over-score">Final Score: <span id="finalScore">0</span></div>
+        <button class="restart-button" onclick="startGame()">Try Not To Die This Time</button>
+      </div>
+    </div>
+
+    <div class="player" id="player"></div>
+
+    <div class="instructions">
+      Move mouse to control • Click to shoot • Destroy shapes before they reach the bottom!
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
